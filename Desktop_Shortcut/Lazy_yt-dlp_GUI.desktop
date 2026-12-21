@@ -1,0 +1,14 @@
+#!/usr/bin/env xdg-open
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Lazy yt-dlp GTK4
+Comment=GUI frontend for yt-dlp
+Exec=python3 /home/user/Lazy_yt-dlp/gui.py
+Icon=/home/user/Lazy_yt-dlp/icon/Yt-dlp_logo.png
+Terminal=false
+StartupNotify=true
+
+
+
+
